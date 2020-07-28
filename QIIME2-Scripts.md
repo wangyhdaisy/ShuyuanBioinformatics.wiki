@@ -17,7 +17,7 @@ things to whatever file you're trying to run.
 ```
 $ chmod +x filename.sh
 ```
-If this is your first time running the file, you have to run this line, or else you do not have permission to actually run the file.
+If this is your first time running the file, you have to run this line, or else you do not have permission to actually run the file. Otherwise, feel free to skip it.
 
 ##### 2. Run the file
 ```
