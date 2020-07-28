@@ -1,8 +1,8 @@
-# QIIME2 Scripts - Daisy Dionne Horse Project
+# QIIME2 Scripts
 
 ## Introduction
-This is wiki for the QIIME2 scripts that Daisy and Dionne used for their horse project. 
-These scripts contain names that are specific to that project, and you should **change the names of files/folder paths before you use this script**. Any inquiries should be 
+This is wiki for QIIME2 scripts from the Moving Pictures tutorial which you can find [here](https://docs.qiime2.org/2020.2/tutorials/moving-pictures/). 
+Please **change the names of files/folder paths before you use this script**. Any inquiries should be 
 directed to Daisy at 0109024@student.isf.edu.hk or wangyhdaisy@gmail.com.
 
 ## Frequently Asked Questions
@@ -26,7 +26,7 @@ If this is your first time running the file, you have to run this line, or else 
 Yes it is literally that simple.
 
 ### Do I have to change the filenames and file pathways? 
-Yes. Unless you want a complete repeat of Daisy and Dionne's project, please change the filenames appropriately.
+Yes. Please change the filenames appropriately, or else nothing will work.
 
 ## Description of each script
 ### feature_table.sh
