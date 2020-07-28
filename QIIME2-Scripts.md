@@ -1,5 +1,3 @@
-# QIIME2 Scripts
-
 ## Introduction
 This is wiki for QIIME2 scripts from the Moving Pictures tutorial which you can find [here](https://docs.qiime2.org/2020.2/tutorials/moving-pictures/). 
 Please **change the names of files/folder paths before you use this script**. Any inquiries should be 
