@@ -21,7 +21,7 @@ If this is your first time running the file, you have to run this line, or else 
 
 ##### 2. Run the file
 ```
-./filename.sh
+$ ./filename.sh
 ```
 Yes it is literally that simple.
 
